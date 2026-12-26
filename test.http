@@ -1,0 +1,29 @@
+### Sprawdzenie statusu serwera
+GET http://localhost:8080/api/healthz
+
+### Sprawdzenie panelu admina i liczby odwiedzin
+GET http://localhost:8080/admin/metrics
+
+### Zresetowanie licznika odwiedzin
+POST http://localhost:8080/admin/reset
+
+
+### Zadanie
+POST http://localhost:8080/api/validate_chirp 
+Content-Type: application/json
+
+{
+    "body": "This is a kerfuffle opinion I need to share with the world"
+}
+
+
+###Test
+POST http://localhost:8080/admin/reset
+
+
+###Test2
+GET http://localhost:8080/api/chrips
+
+
+###Test3
+POST http://localhost:8080/api/users
